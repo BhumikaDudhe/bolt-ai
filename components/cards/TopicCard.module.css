@@ -1,0 +1,49 @@
+.topicCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconWrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--lavender-soft);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.stats {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.percent {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.lessons {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.difficultyRow {
+  display: flex;
+  justify-content: space-between;
+}
